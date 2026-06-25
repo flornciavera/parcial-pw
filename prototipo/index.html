@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html  sslang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alquimia Visual</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="../index.html" class="btn-home">🏠 Volver al inicio</a>
+
+    <h1>Detector de Colores 🎨</h1>
+    
+    <div class="camera-container">
+        <video id="videoElement" autoplay></video> 
+        <div class="target-square"></div>
+    </div>
+
+    <button id="captureButton">Capturar Color</button>
+    
+    <canvas id="canvasElement"></canvas>
+
+    <div id="resultMessage">
+        <h2>Cargando cámara...</h2> 
+        <p>Apunta el recuadro a un objeto y presiona "Capturar Color".</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+/* --- RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #0a0a14;
+    color: #fff;
+    line-height: 1.6;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    width: 100%;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b0b15;
+    border-bottom: 1px solid rgba(150, 80, 255, 0.4);
+    box-shadow: 0 0 15px rgba(150, 80, 255, 0.25);
+}
+
+.nav-left {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.logo {
+    width: 32px;
+    filter: drop-shadow(0 0 6px #a770ff);
+}
+
+.navbar h1 {
+    font-size: 1.4rem;
+    color: #c99aff;
+}
+
+.nav-right a {
+    margin-left: 20px;
+    color: #d4b8ff;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.nav-right a:hover {
+    color: #fff;
+}
+
+/* --- HERO --- */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    color: #c99aff;
+    text-shadow: 0 0 10px rgba(150, 80, 255, 0.6);
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 15px auto;
+    color: #d9ccff;
+}
+
+.btn-primary {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #8f44ff;
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+    box-shadow: 0 0 15px rgba(150, 80, 255, 0.5);
+}
+
+.btn-primary:hover {
+    background: #9f5aff;
+}
+
+/* --- CAJA PREVIEW ESTILO APP ORIGINAL --- */
+.preview-box {
+    width: 80%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 50px 20px;
+    background: linear-gradient(145deg, #0b0b17, #090912);
+    border-radius: 20px;
+    border: 1px solid rgba(180, 90, 255, 0.35);
+    box-shadow: 0 0 20px rgba(160, 80, 255, 0.25);
+    text-align: center;
+}
+
+.camera-icon {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    color: #ff7b7b;
+}
+
+.camera-text {
+    margin-bottom: 15px;
+    color: #ffb0b0;
+}
+
+.btn-secondary {
+    padding: 10px 20px;
+    background: #8f44ff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(150, 80, 255, 0.4);
+}
+
+.btn-secondary:hover {
+    background: #9f5aff;
+}
+
+/* --- SERVICIOS --- */
+.servicios {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.servicios h2 {
+    margin-bottom: 30px;
+    color: #c99aff;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #12121e;
+    border-radius: 18px;
+    width: 260px;
+    padding: 25px;
+    border: 1px solid rgba(160, 80, 255, 0.3);
+    box-shadow: 0 0 20px rgba(150, 80, 255, 0.25);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #d4b8ff;
+}
+
+.card p {
+    color: #e3dcff;
+}
+
+/* --- AUTORES --- */
+.autores {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.autores h2 {
+    margin-bottom: 20px;
+    color: #c99aff;
+}
+
+/* --- FOOTER --- */
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #0b0b15;
+    border-top: 1px solid rgba(150, 80, 255, 0.3);
+}
+
+/* ====== Secciones informativas ====== */
+
+.info-section {
+    padding: 60px 20px;
+    text-align: center;
+    color: #e8d9ff;
+}
+
+.info-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    color: #c59bff;
+    text-shadow: 0 0 10px rgba(197, 155, 255, 0.6);
+}
+
+.info-box {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(15, 6, 40, 0.7);
+    border-radius: 20px;
+    padding: 25px 35px;
+    border: 1px solid rgba(180, 120, 255, 0.3);
+    box-shadow: 0 0 20px rgba(150, 80, 255, 0.25);
+    text-align: left;
+}
+
+.info-box p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.info-box ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.info-box ul li {
+    font-size: 1.05rem;
+    background: rgba(120, 70, 255, 0.15);
+    padding: 12px 18px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    border: 1px solid rgba(150, 100, 255, 0.3);
+    box-shadow: 0 0 10px rgba(150, 100, 255, 0.2);
+}
+
+/* --- SOBRE NOSOTROS --- */
+.about-section {
+  padding: 60px 20px;
+  background: #ffffff10; /* transparente suave para que quede elegante */
+  backdrop-filter: blur(4px);
+  border-radius: 12px;
+  margin: 60px auto;
+  max-width: 900px;
+  box-shadow: 0 0 10px #00000020;
+}
+
+.about-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 25px;
+}
+
+.about-section p {
+  color: #f0f0f0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+/* Títulos con brillo */
+.glow-title {
+  color: #fff;
+  text-shadow: 
+     0 0 10px #ffffff80,
+     0 0 20px #ffffff70,
+     0 0 40px #ffffff60;
+  transition: text-shadow 0.3s ease;
+}
+
+.glow-title:hover {
+  text-shadow: 
+     0 0 15px #ffffffb0,
+     0 0 30px #ffffff90,
+     0 0 50px #ffffff80;
+}
